@@ -21,3 +21,4 @@ repository che contiene gli esercizi del corso con epicode di python, Ai e Machi
 - 19_ottimizzazione_avanzata_e_debug_delle_operazioni_su_dataframe: esercizi della lezione omonima
 - 20_fondamenti_avanzati_di_matplotlib_per_data_science: esercizi di fine lezione
 - 21_gestione_figure_complesse_layout_gridspec_subplot_avanzati: esercizi di fine lezione
+- 22_assi_personalizzati_scale_log_e_ticks_custom: esercizi di fine lezione
